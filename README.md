@@ -1,4 +1,5 @@
 # Understanding JEPA: Architectures, LLM Integration, and Anti-Collapse Mechanisms
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25423629.svg)](https://doi.org/10.5281/zenodo.25423629)
 
 **Author:** David KH Chan  
 **Affiliation:** Wildnerve AI | Independent AI & Neural Network Researcher  
@@ -24,3 +25,18 @@ To address this, this document analyzes **SADL** (Supply And Demand Loss), a zer
 
 ## 📚 Citation
 If you find this whitepaper useful in your research or engineering work, please cite it using the provided `CITATION.cff` file or the format below:
+
+**BibTeX:**  
+```bibtex
+@techreport{chan2026understanding,
+  title={Understanding JEPA: Architectures, LLM Integration, and Anti-Collapse Mechanisms},
+  author={Chan, David KH},
+  year={2026},
+  institution={Wildnerve AI},
+  doi={10.5281/zenodo.25423629},
+  url={https://github.com/deyvitt/understanding-jepa-whitepaper},
+  note={Available at: https://doi.org/10.5281/zenodo.25423629}
+}
+
+APA Format:
+Chan, D. K. H. (2026). Understanding JEPA: Architectures, LLM Integration, and Anti-Collapse Mechanisms (Version 1.0.0) [Whitepaper]. Wildnerve AI. Zenodo. https://doi.org/10.5281/zenodo.25423629
