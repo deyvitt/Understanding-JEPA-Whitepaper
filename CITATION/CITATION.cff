@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this whitepaper, please cite it as below."
+title: "Understanding JEPA: Architectures, LLM Integration, and Anti-Collapse Mechanisms"
+authors:
+  - family-names: Chan
+    given-names: David KH
+    affiliation: "Wildnerve AI"
+version: 1.0.0
+date-released: 2026-12-18
+url: "https://github.com/YOUR_GITHUB_USERNAME/understanding-jepa-whitepaper"
+repository-code: "https://github.com/YOUR_GITHUB_USERNAME/understanding-jepa-whitepaper"
+keywords:
+  - "JEPA"
+  - "LLM-JEPA"
+  - "Representation Collapse"
+  - "SADL"
+  - "B.R.A.I.N."
+  - "BabyBIONN"
+  - "Self-Supervised Learning"
+license: CC-BY-4.0
